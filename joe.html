@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Brand</title>
+    <style>
+        * {
+            margin: 0; padding: 0; box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background-color: #1a1a1a;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: #ccc;
+        }
+
+        nav {
+            background: #333;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav a {
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background: #555;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .about img {
+            float: right;
+            margin-left: 20px;
+            width: 150px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #1a1a1a;
+        }
+
+        .skills ul {
+            list-style-type: square;
+            columns: 2;
+            gap: 50px;
+        }
+
+        .portfolio .project {
+            margin-bottom: 20px;
+        }
+
+        .contact input, .contact textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+
+        .contact button {
+            padding: 10px 20px;
+            background: #1a1a1a;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .contact button:hover {
+            background: #444;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1a1a1a;
+            color: #fff;
+        }
+
+        @media (max-width: 600px) {
+            .about img {
+                float: none;
+                display: block;
+                margin: 0 auto 20px auto;
+            }
+
+            .skills ul {
+                columns: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Joseph Waithaka Marwa</h1>
+        <p>Web Developer | Graphics Designer | Freelance Content Writer| Freelance Translator & Interpreter</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about" class="about">
+        <h2>What about Me?</h2>
+        <img src="Photos/Marwa 2.png" alt="Profile Photo">
+        <p>Hello! I’m a passionate web developer with a knack for creating clean, modern, and user-friendly websites. With over 5 years of experience in front-end and back-end development, 
+            I aim to help businesses establish a strong online presence. This would heelp businesses and organization attract their customers and raise their potential value in the market</p>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2>Hard Skills</h2>
+        <ul>
+            <li>HTML & CSS</li>
+            <li>JavaScript</li>
+            <li>Python & Flask</li>
+            <li>React.js</li>
+            <li>UI/UX Design</li>
+            <li>MySQL</li>
+            <li>WordPress</li>
+            <li>Git & GitHub</li>
+            <li>Visual Basic.Net</li>
+            </ul>
+    </section>
+    <img src="Photos/Marwa.png" width: 20px alt="Profile Photo">
+     <section id="Soft skills" class="Soft skills">
+        <h2>Soft Skills</h2>
+        <ul>
+            <li>Effective Communication</li>
+            <li>Critical Thinking</li>
+            <li>Problem Solving</li>
+            <li>Time Management</li>
+            <li>Adaptability</li>
+            <li>Accommodative</li>
+            <li>Teamwork</li>
+            <li>Analytical</li>
+            <li>Conlict Management</li>
+        </ul>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <h2>Portfolio</h2>
+        <div class="project">
+            <h3><b></b>Project One: My Personal Website</h3></b></h3>
+            <p>Developed my personal website, with all the features included to make it a dynamic and responsive site. This is also used for marketing purposes, where I will be posting the projects being undertaken or the projects that have already been completed. It shall also include contact relevant details , just incase any potential customer would like to reach out for a task to be done.</p>
+        </div>
+        <div class="project">
+            <h3>Project Two</h3>
+            <p>Description of the project goes here. Highlight what technologies were used.</p>
+        </div>
+        <div class="project">
+            <h3>Project Three</h3>
+            <p>Description of the project goes here. Share what problem it solves.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <form action="#" method="post">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2025 Joseph Marwa | All Rights Reserved
+    </footer>
+
+</body>
+</html>
